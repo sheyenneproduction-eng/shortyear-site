@@ -84,3 +84,4 @@
 @media (prefers-reduced-motion: reduce) {
   .grow img, .more .chev { transition: none; }
 }
+.cd .more-ex { display: block; margin: 14px 0 0; color: var(--accent); font-size: 14px; font-weight: 600; text-align: center; text-decoration: none; }
