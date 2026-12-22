@@ -52,3 +52,8 @@ main.article > .ex { max-width: none; margin-top: 48px; padding: 28px 0 0; borde
 .article .toc { display: grid; gap: 8px; margin-top: 26px; padding: 22px 24px 22px 44px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); }
 .article h3 { scroll-margin-top: 16px; }
 .article > h3 { margin-top: 34px; font-size: 21px; }
+.goals .table table { table-layout: fixed; }
+.goals th:nth-child(1):nth-last-child(3) { width: 31%; }
+.goals th:nth-child(2):nth-last-child(2) { width: 39%; }
+.goals h2 { scroll-margin-top: 16px; }
+@media (max-width: 640px) { .goals table { font-size: 14px; } .goals th, .goals td { padding: 10px 8px; overflow-wrap: break-word; } }
